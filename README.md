@@ -49,6 +49,6 @@ Em desenvolvimento — versão inicial.
 
 ## Autor
 
-Estudante de Análise e Desenvolvimento de Sistemas, com experiência profissional em processos, faturamento, logística e operações.
+Estudante de Análise e Desenvolvimento de Sistemas, com experiência profissional em processos fiscais, faturamento, logística e operações.
 
 **Objetivo:** conectar conhecimento de negócio, tecnologia e inteligência artificial para resolver problemas reais.
