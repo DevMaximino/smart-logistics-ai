@@ -218,3 +218,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Gemini API e configurações privadas
+.env.*
+!.env.example
+
+# Banco de dados SQLite local
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit
+.streamlit/config.toml

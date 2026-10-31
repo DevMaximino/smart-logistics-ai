@@ -1,0 +1,51 @@
+id_pedido,data_pedido,regiao,tempo_preparacao_min,tempo_estimado_entrega_min,tempo_real_entrega_min,status,ocorrencia
+1001,2026-10-21,Centro,5,43,32,Entregue,Sem ocorrência
+1002,2026-10-05,Centro,26,43,49,Entregue,Problema operacional
+1003,2026-10-02,Centro,7,26,29,Entregue,Alta demanda
+1004,2026-10-18,Norte,27,40,59,Entregue,Chuva
+1005,2026-10-15,Oeste,13,45,15,Entregue,Sem ocorrência
+1006,2026-10-06,Leste,15,28,24,Entregue,Sem ocorrência
+1007,2026-10-25,Sul,8,22,39,Entregue,Distancia
+1008,2026-10-20,Sul,30,21,61,Entregue,Alta demanda
+1009,2026-10-30,Leste,7,37,33,Entregue,Sem ocorrência
+1010,2026-10-20,Sul,23,26,60,Entregue,Chuva
+1011,2026-10-25,Sul,7,27,21,Entregue,Sem ocorrência
+1012,2026-10-15,Sul,10,31,37,Entregue,Distancia
+1013,2026-10-23,Centro,24,40,25,Entregue,Sem ocorrência
+1014,2026-10-08,Norte,19,32,,Cancelado,Chuva
+1015,2026-10-22,Sul,29,44,18,Entregue,Sem ocorrência
+1016,2026-10-02,Sul,17,28,19,Entregue,Sem ocorrência
+1017,2026-10-19,Sul,11,40,46,Entregue,Problema operacional
+1018,2026-10-05,Sul,9,27,62,Entregue,Distancia
+1019,2026-10-24,Oeste,18,38,40,Entregue,Chuva
+1020,2026-10-17,Leste,7,44,18,Entregue,Sem ocorrência
+1021,2026-10-05,Norte,30,41,42,Entregue,Problema operacional
+1022,2026-10-13,Oeste,19,36,,Cancelado,Alta demanda
+1023,2026-10-22,Centro,26,37,63,Entregue,Distancia
+1024,2026-10-04,Sul,18,25,44,Entregue,Distancia
+1025,2026-10-17,Norte,21,23,55,Entregue,Chuva
+1026,2026-10-05,Sul,29,25,,Cancelado,Alta demanda
+1027,2026-10-20,Sul,20,20,,Cancelado,Distancia
+1028,2026-10-08,Centro,12,38,20,Entregue,Sem ocorrência
+1029,2026-10-16,Centro,29,37,64,Entregue,Problema operacional
+1030,2026-10-18,Norte,13,36,53,Entregue,Chuva
+1031,2026-10-30,Oeste,29,43,59,Entregue,Distancia
+1032,2026-10-13,Sul,19,36,43,Entregue,Chuva
+1033,2026-10-03,Sul,5,38,50,Entregue,Chuva
+1034,2026-10-01,Centro,27,40,18,Entregue,Sem ocorrência
+1035,2026-10-29,Centro,15,22,47,Entregue,Problema operacional
+1036,2026-10-07,Oeste,9,43,51,Entregue,Chuva
+1037,2026-10-26,Leste,30,33,27,Entregue,Sem ocorrência
+1038,2026-10-22,Leste,16,33,41,Entregue,Alta demanda
+1039,2026-10-22,Centro,6,32,61,Entregue,Alta demanda
+1040,2026-10-08,Norte,11,37,43,Entregue,Chuva
+1041,2026-10-09,Leste,12,22,43,Entregue,Alta demanda
+1042,2026-10-02,Oeste,5,22,63,Entregue,Chuva
+1043,2026-10-14,Leste,20,26,,Cancelado,Chuva
+1044,2026-10-13,Centro,17,28,65,Entregue,Distancia
+1045,2026-10-14,Oeste,26,42,46,Entregue,Distancia
+1046,2026-10-07,Centro,23,43,49,Entregue,Distancia
+1047,2026-10-02,Centro,23,35,,Cancelado,Chuva
+1048,2026-10-02,Oeste,7,25,19,Entregue,Sem ocorrência
+1049,2026-10-22,Norte,17,23,51,Entregue,Alta demanda
+1050,2026-10-20,Centro,18,41,52,Entregue,Distancia
