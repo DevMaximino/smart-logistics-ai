@@ -7,7 +7,7 @@ AI-powered logistics and operation intelligence project
 
 ## Sobre o projeto
 
-O Smart Logistics AI é um projeto acadêmico de desenvolvimento de uma solução para análise de dados operacionais e identificação de padrões relacionados ao desempenho de entregas.
+O Smart Logistics AI é um prototipo acadêmico de desenvolvimento de uma solução para análise de dados operacionais e identificação de padrões relacionados ao desempenho de entregas.
 
 A proposta é explorar como Python, SQL e Inteligência Artificial podem apoiar a identificação de ocorrências, análise de atrasos e tomada de decisão em operações logísticas.
 
